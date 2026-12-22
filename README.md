@@ -4,7 +4,7 @@
 
 Code for the paper **"Evaluating large language models for inverse semiconductor design"**, *Digital Discovery* 5(2), 780–792 (2026), [doi:10.1039/D5DD00544B](https://doi.org/10.1039/D5DD00544B).
 
-**In short:** we fine-tune four open LLMs (including TinyLlama and Mistral-7B) with 4-bit QLoRA on three DFT datasets (12 models) to write crystal structures (lattice constants, angles, atomic coordinates) as text from a target property. The best model generated ~100,000 candidate crystals, which ALIGNN screening and DFT narrowed to six new semiconductors near the convex hull.
+**In short:** we fine-tune four open LLMs (including TinyLlama and Mistral-7B) with 4-bit QLoRA on three DFT datasets of superconducting and semiconducting materials at different levels of DFT theory (12 models in total) to write crystal structures (lattice constants, angles, atomic coordinates) as text from a target property. The best model generated ~100,000 candidate crystals, which ALIGNN screening and DFT narrowed to six new semiconductors near the convex hull.
 
 ```bibtex
 @article{kilic2026semiconllm,
@@ -18,10 +18,6 @@ Code for the paper **"Evaluating large language models for inverse semiconductor
   doi     = {10.1039/D5DD00544B}
 }
 ```
-
-A project for generating atomic structures using Large Language Models (LLMs).
-
-In this study, we fine-tune multiple LLMs on various density functional theory (DFT) datasets (including superconducting and semiconducting materials at different levels of DFT theory) and apply quantitative metrics to benchmark their effectiveness.
 
 ![Example Atomic Structure](figures/FullPipeline.png)
 
@@ -139,11 +135,6 @@ To compare the inference or training times of different models, use the `time_cm
 ```bash
 python time_cmp.py
 ```
-
-## Publication
-
-Muhammed Nur Talha Kilic, Daniel Wines, Kamal Choudhary,Vishu Gupta, Youjia Li, Sayak Chakrabarty, Wei-Keng Liao, Alok Choudhary, Ankit Agrawal", Manuscript in preparation.
-
 
 ## Contact
 Ankit Agrawal <ankit-agrawal@northwestern.edu> and Talha Kilic <talha.kilic@u.northwestern.edu>
