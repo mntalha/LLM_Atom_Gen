@@ -1,5 +1,24 @@
 ## SemiconLLM: Evaluating Large Language Models for Inverse Semiconductor Design
 
+[![Paper](https://img.shields.io/badge/Digital%20Discovery-2026-blue)](https://doi.org/10.1039/D5DD00544B)
+
+Code for the paper **"Evaluating large language models for inverse semiconductor design"**, *Digital Discovery* 5(2), 780–792 (2026), [doi:10.1039/D5DD00544B](https://doi.org/10.1039/D5DD00544B).
+
+**In short:** we fine-tune open LLMs (TinyLlama, Mistral-7B, Llama-2/3, Gemma) to write crystal structures (lattice constants, angles, atomic coordinates) as text from a target property, benchmark 12 model/dataset combinations, screen ~100,000 generated candidates with ALIGNN, and confirm six new semiconductors with DFT.
+
+```bibtex
+@article{kilic2026semiconllm,
+  title   = {Evaluating large language models for inverse semiconductor design},
+  author  = {Kilic, Muhammed Nur Talha and Wines, Daniel and Choudhary, Kamal and Gupta, Vishu and Li, Youjia and Chakrabarty, Sayak and Liao, Wei-keng and Choudhary, Alok and Agrawal, Ankit},
+  journal = {Digital Discovery},
+  volume  = {5},
+  number  = {2},
+  pages   = {780--792},
+  year    = {2026},
+  doi     = {10.1039/D5DD00544B}
+}
+```
+
 A project for generating atomic structures using Large Language Models (LLMs).
 
 In this study, we fine-tune multiple LLMs on various density functional theory (DFT) datasets (including superconducting and semiconducting materials at different levels of DFT theory) and apply quantitative metrics to benchmark their effectiveness.
