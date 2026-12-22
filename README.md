@@ -4,7 +4,7 @@
 
 Code for the paper **"Evaluating large language models for inverse semiconductor design"**, *Digital Discovery* 5(2), 780–792 (2026), [doi:10.1039/D5DD00544B](https://doi.org/10.1039/D5DD00544B).
 
-**In short:** we fine-tune open LLMs (TinyLlama, Mistral-7B, Llama-2/3, Gemma) to write crystal structures (lattice constants, angles, atomic coordinates) as text from a target property, benchmark 12 model/dataset combinations, screen ~100,000 generated candidates with ALIGNN, and confirm six new semiconductors with DFT.
+**In short:** we fine-tune four open LLMs (including TinyLlama and Mistral-7B) with 4-bit QLoRA on three DFT datasets (12 models) to write crystal structures (lattice constants, angles, atomic coordinates) as text from a target property. The best model generated ~100,000 candidate crystals, which ALIGNN screening and DFT narrowed to six new semiconductors near the convex hull.
 
 ```bibtex
 @article{kilic2026semiconllm,
